@@ -63,7 +63,7 @@ import {
 /**
  * CUSTOMIZE: Update these values for your CRM
  */
-const SERVER_NAME = 'lineer-mcp-pipedrive';
+const SERVER_NAME = 'primrose-mcp-pipedrive';
 const SERVER_VERSION = '1.0.0';
 
 // =============================================================================
